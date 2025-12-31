@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 352" width="256" height="352">
+  <!-- Receipt/Bill Shape with torn bottom -->
+  <path d="M0 24 C0 10.745 10.745 0 24 0 L232 0 C245.255 0 256 10.745 256 24 L256 332 L236 312 L216 332 L196 312 L176 332 L156 312 L136 332 L116 312 L96 332 L76 312 L56 332 L36 312 L16 332 L0 316 Z" 
+        fill="#FF6B6B"/>
+  
+  <!-- Barcode area background -->
+  <rect x="32" y="40" width="192" height="80" rx="8" fill="#FFFFFF"/>
+  
+  <!-- Barcode lines -->
+  <rect x="48" y="52" width="6" height="56" fill="#1A1A2E"/>
+  <rect x="60" y="52" width="3" height="56" fill="#1A1A2E"/>
+  <rect x="70" y="52" width="8" height="56" fill="#1A1A2E"/>
+  <rect x="86" y="52" width="4" height="56" fill="#1A1A2E"/>
+  <rect x="98" y="52" width="6" height="56" fill="#1A1A2E"/>
+  <rect x="112" y="52" width="3" height="56" fill="#1A1A2E"/>
+  <rect x="122" y="52" width="10" height="56" fill="#1A1A2E"/>
+  <rect x="140" y="52" width="5" height="56" fill="#1A1A2E"/>
+  <rect x="152" y="52" width="6" height="56" fill="#1A1A2E"/>
+  <rect x="166" y="52" width="3" height="56" fill="#1A1A2E"/>
+  <rect x="176" y="52" width="8" height="56" fill="#1A1A2E"/>
+  <rect x="192" y="52" width="4" height="56" fill="#1A1A2E"/>
+  <rect x="204" y="52" width="6" height="56" fill="#1A1A2E"/>
+  
+  <!-- Item lines -->
+  <rect x="32" y="148" width="140" height="14" rx="7" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="188" y="148" width="36" height="14" rx="7" fill="#FFFFFF"/>
+  
+  <rect x="32" y="180" width="120" height="14" rx="7" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="188" y="180" width="36" height="14" rx="7" fill="#FFFFFF"/>
+  
+  <rect x="32" y="212" width="100" height="14" rx="7" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="188" y="212" width="36" height="14" rx="7" fill="#FFFFFF"/>
+  
+  <!-- Divider -->
+  <line x1="32" y1="248" x2="224" y2="248" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="8,6" opacity="0.7"/>
+  
+  <!-- Total row -->
+  <rect x="32" y="268" width="56" height="18" rx="9" fill="#FFFFFF"/>
+  <rect x="156" y="268" width="68" height="18" rx="9" fill="#2ED573"/>
+</svg>
